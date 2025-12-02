@@ -1,0 +1,14 @@
+.env
+.venv/
+venv/
+ENV/
+env/
+__pycache__/
+*.pyc
+*.pt
+*.pth
+*.mp4
+tracked_output.mp4
+*.csv
+tracking_output.csv
+D:\yolo-object-tracking\License Plate Detection Test.mp4
